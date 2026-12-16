@@ -3,7 +3,7 @@ name: build
 on:
   pull_request:
   push:
-    branches: [fix/dependency-security-updates, ci/baseline-msbuild-fix]
+    branches: [fix/dependency-security-updates]
   workflow_dispatch:
 
 concurrency:
